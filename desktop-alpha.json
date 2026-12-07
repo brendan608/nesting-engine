@@ -1,16 +1,16 @@
 {
-    "version":  "0.2.23",
-    "tag":  "desktop-alpha-v0.2.23",
+    "version":  "0.2.24",
+    "tag":  "desktop-alpha-v0.2.24",
     "url":  "",
     "parts":  [
-                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.23/NestingEngineDesktop-0.2.23-alpha.zip.001",
-                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.23/NestingEngineDesktop-0.2.23-alpha.zip.002",
-                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.23/NestingEngineDesktop-0.2.23-alpha.zip.003",
-                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.23/NestingEngineDesktop-0.2.23-alpha.zip.004",
-                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.23/NestingEngineDesktop-0.2.23-alpha.zip.005",
-                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.23/NestingEngineDesktop-0.2.23-alpha.zip.006",
-                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.23/NestingEngineDesktop-0.2.23-alpha.zip.007",
-                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.23/NestingEngineDesktop-0.2.23-alpha.zip.008"
+                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.24/NestingEngineDesktop-0.2.24-alpha.zip.001",
+                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.24/NestingEngineDesktop-0.2.24-alpha.zip.002",
+                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.24/NestingEngineDesktop-0.2.24-alpha.zip.003",
+                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.24/NestingEngineDesktop-0.2.24-alpha.zip.004",
+                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.24/NestingEngineDesktop-0.2.24-alpha.zip.005",
+                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.24/NestingEngineDesktop-0.2.24-alpha.zip.006",
+                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.24/NestingEngineDesktop-0.2.24-alpha.zip.007",
+                  "https://github.com/brendan608/nesting-engine/releases/download/desktop-alpha-v0.2.24/NestingEngineDesktop-0.2.24-alpha.zip.008"
               ],
-    "sha256":  "47acd1370b34c30ef8c8a788409a17ac7a2b4babdc5f83e6947949b9cabf9fee"
+    "sha256":  "d6b193b6f50be6c3d3aa852448ac412935ad07354eaf26dcdbb06d66a9597960"
 }
